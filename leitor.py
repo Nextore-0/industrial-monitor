@@ -1,0 +1,1 @@
+"""Recebe um arquivo JSON, le e devolve os dados"""

@@ -1,0 +1,1 @@
+"""Coordena: chama o leitor, passa os dados ao analisador e apresenta a tela."""
