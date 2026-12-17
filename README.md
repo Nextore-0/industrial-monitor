@@ -1,18 +1,18 @@
-# Industrial Monitor    
+# Industrial Monitor
 
-    Objetivo do projeto: ler dados JSON de equipamentos industriais, comparar temperatura e vibração com limites, classificar a condição e gerar alertas. Pode mencionar que é um projeto de aprendizado.
-
+Projeto de aprendizado em Python que lê dados JSON de equipamentos
+industriais, compara temperatura e vibração com limites, classifica
+a condição e gera alertas.
 
 ## Estrutura do projeto
 
-- `main.py`  - [Coordena: chama o leitor, passa os dados ao analisador e apresenta a tela.]
+- `main.py` — Coordena leitor e analisador e apresenta o resultado.~
 
-- `leitor.py` - [Recebe um arquivo JSON, le e devolve os dados]
+- `leitor.py` — Lê o arquivo JSON dos equipamentos e devolve os dados.
 
-- `analisador.py` - [Compara medições com limites e classifica a condição.]
-
-
+- `analisador.py` — Compara medições com limites e classifica a condição.
 
 ## Status
 
-    Atualmente o projeto está em desenvolvimento,estrutura inicial criada, funcionalidades ainda não implementadas.
+Atualmente o projeto está em desenvolvimento: estrutura inicial
+criada, funcionalidades ainda não implementadas.
