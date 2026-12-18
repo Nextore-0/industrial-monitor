@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "nome": "Motor principal",
+    "temperatura": 88.7,
+    "vibracao": 1.2,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 2,
+    "nome": "Bomba de recalque",
+    "temperatura": 82.4,
+    "vibracao": 1.9,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 3,
+    "nome": "Compressor de ar",
+    "temperatura": 85.1,
+    "vibracao": 3.5,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 4,
+    "nome": "Ventilador industrial",
+    "temperatura": 85.0,
+    "vibracao": 7.8,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 5,
+    "nome": "Esteira transportadora",
+    "temperatura": 95.3,
+    "vibracao": 7.4,
+    "status_operacional": "Manutenção"
+  },
+  {
+    "id": 6,
+    "nome": "Redutor de velocidade",
+    "temperatura": 76.9,
+    "vibracao": 9.2,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 7,
+    "nome": "Torno CNC",
+    "temperatura": 79.3,
+    "vibracao": 9.0,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 8,
+    "nome": "Prensa hidráulica",
+    "temperatura": 69.9,
+    "vibracao": 5.7,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 9,
+    "nome": "Gerador auxiliar",
+    "temperatura": 92.5,
+    "vibracao": 6.1,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 10,
+    "nome": "Misturador industrial",
+    "temperatura": 70.0,
+    "vibracao": 4.1,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 11,
+    "nome": "Exaustor da caldeira",
+    "temperatura": 74.6,
+    "vibracao": 11.0,
+    "status_operacional": "Manutenção"
+  },
+  {
+    "id": 12,
+    "nome": "Bomba de óleo",
+    "temperatura": 67.2,
+    "vibracao": 9.7,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 13,
+    "nome": "Moedor de matéria-prima",
+    "temperatura": 52.4,
+    "vibracao": 2.7,
+    "status_operacional": "Operando"
+  },
+  {
+    "id": 14,
+    "nome": "Resfriador industrial",
+    "temperatura": 63.8,
+    "vibracao": 5.7,
+    "status_operacional": "Parado"
+  },
+  {
+    "id": 15,
+    "nome": "Elevador de carga",
+    "temperatura": 58.1,
+    "vibracao": 4.1,
+    "status_operacional": "Operando"
+  }
+]

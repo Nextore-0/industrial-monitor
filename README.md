@@ -6,7 +6,7 @@ a condição e gera alertas.
 
 ## Estrutura do projeto
 
-- `main.py` — Coordena leitor e analisador e apresenta o resultado.~
+- `main.py` — Coordena leitor e analisador e apresenta o resultado.
 
 - `leitor.py` — Lê o arquivo JSON dos equipamentos e devolve os dados.
 
